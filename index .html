@@ -2,6 +2,9 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'unsafe-inline'; img-src 'self' data:; connect-src https://ppauggpkcvemhdweahgx.supabase.co wss://ppauggpkcvemhdweahgx.supabase.co; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<script>if(window.top!==window.self){document.documentElement.style.display="none";try{window.top.location=window.self.location}catch(e){}}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Call to Close">
@@ -67,7 +70,7 @@ CH=["Call","WhatsApp","Meeting","Presentation","Follow-up","Note"],RT=["Buy","Re
 
 /* ---------- language: core terms (Leads, Requests, Meetings, Follow-ups, stages...) stay English in both ---------- */
 const T={
-ar:{q_hint:"3 بيانات بس. كمّل الباقي بعدين من صفحة العميل.",q_save:"حفظ وإضافة تاني",fu_when:"المتابعة",f_tom:"بكرة",f_tod:"النهارده",f_3d:"بعد 3 أيام",f_none:"بدون متابعة",tpl_h:"قوالب رسائل واتساب",tpl_hint:"اكتب {name} مكان اسم العميل، وهيتبدل بالاسم الأول عند الإرسال.",tpl_title:"عنوان القالب",tpl_text:"نص الرسالة",tpl_add:"إضافة قالب",tpl_send:"إرسال واتساب بالقالب",tpl_need:"اكتب العنوان والنص",no_phone:"العميل ده ملوش رقم تليفون",owner:"المسؤول",all_owners:"كل الموظفين",assign:"المسؤول عن العميل",team_list:"الفريق",display_name:"الاسم المعروض",save_name:"حفظ الاسم",me:"أنا",add:"إضافة",email:"الإيميل",password:"كلمة السر (6 أحرف على الأقل)",login:"دخول",signup:"حساب جديد",logout:"خروج",signup_ok:"تم إنشاء الحساب. لو طلب تأكيد الإيميل أكّده ثم سجّل الدخول.",
+ar:{q_hint:"3 بيانات بس. كمّل الباقي بعدين من صفحة العميل.",q_save:"حفظ وإضافة تاني",fu_when:"المتابعة",f_tom:"بكرة",f_tod:"النهارده",f_3d:"بعد 3 أيام",f_none:"بدون متابعة",tpl_h:"قوالب رسائل واتساب",tpl_hint:"اكتب {name} مكان اسم العميل، وهيتبدل بالاسم الأول عند الإرسال.",tpl_title:"عنوان القالب",tpl_text:"نص الرسالة",tpl_add:"إضافة قالب",tpl_send:"إرسال واتساب بالقالب",tpl_need:"اكتب العنوان والنص",no_phone:"العميل ده ملوش رقم تليفون",owner:"المسؤول",all_owners:"كل الموظفين",assign:"المسؤول عن العميل",team_list:"الفريق",display_name:"الاسم المعروض",save_name:"حفظ الاسم",me:"أنا",add:"إضافة",email:"الإيميل",password:"كلمة السر (10 أحرف على الأقل)",pw_short:"كلمة السر لازم تكون 10 أحرف على الأقل",login:"دخول",signup:"حساب جديد",logout:"خروج",signup_ok:"تم إنشاء الحساب. لو طلب تأكيد الإيميل أكّده ثم سجّل الدخول.",
 org_prompt:"اسم الحساب / الشركة:",dup_phone:"رقم التليفون مسجل لعميل آخر",new_lead:"+ Lead جديد",new_lead_h:"Lead جديد",
 name:"الاسم *",phone:"التليفون",source:"المصدر",campaign:"الحملة / تفاصيل المصدر",stage:"المرحلة",priority:"الأولوية",value:"القيمة التقديرية (EGP)",next_step:"الخطوة التالية",follow_up:"موعد المتابعة",notes:"ملاحظات",
 save:"حفظ",del_lead:"حذف العميل",del:"حذف",confirm_del:"تأكيد الحذف؟",need_name:"اكتب اسم العميل",saved:"تم الحفظ",added:"تمت الإضافة",
@@ -86,7 +89,7 @@ snooze:"تأجيل",d1:"+1 يوم",d3:"+3 أيام",d7:"+أسبوع",mark:"تم"
 team_h:"إضافة عضو للفريق",member_email:"إيميل العضو (لازم يكون سجّل حساب)",role:"الدور",member_added:"تمت إضافة العضو",
 team_note:"الموظف يعمل حساب بنفسه من صفحة الدخول (حساب جديد)، وبعدها تضيفه هنا بإيميله.",your_role:"دورك",agent:"Agent",team_lead:"Team Lead",manager:"Manager",
 no_perm:"إضافة الأعضاء متاحة للـ Owner والـ Manager فقط.",bad_file:"ملف غير صالح",importing:"جاري الاستيراد...",fail:"تعذر:"},
-en:{q_hint:"Only 3 details. Complete the rest later from the lead page.",q_save:"Save & add another",fu_when:"Follow-up",f_tom:"Tomorrow",f_tod:"Today",f_3d:"In 3 days",f_none:"No follow-up",tpl_h:"WhatsApp message templates",tpl_hint:"Write {name} where the lead name goes; it is replaced with the first name when sending.",tpl_title:"Template title",tpl_text:"Message text",tpl_add:"Add template",tpl_send:"Send WhatsApp template",tpl_need:"Enter a title and text",no_phone:"This lead has no phone number",owner:"Owner",all_owners:"All team",assign:"Assigned to",team_list:"Team",display_name:"Display name",save_name:"Save name",me:"Me",add:"Add",email:"Email",password:"Password (min 6 characters)",login:"Log in",signup:"Sign up",logout:"Log out",signup_ok:"Account created. If email confirmation is required, confirm it then log in.",
+en:{q_hint:"Only 3 details. Complete the rest later from the lead page.",q_save:"Save & add another",fu_when:"Follow-up",f_tom:"Tomorrow",f_tod:"Today",f_3d:"In 3 days",f_none:"No follow-up",tpl_h:"WhatsApp message templates",tpl_hint:"Write {name} where the lead name goes; it is replaced with the first name when sending.",tpl_title:"Template title",tpl_text:"Message text",tpl_add:"Add template",tpl_send:"Send WhatsApp template",tpl_need:"Enter a title and text",no_phone:"This lead has no phone number",owner:"Owner",all_owners:"All team",assign:"Assigned to",team_list:"Team",display_name:"Display name",save_name:"Save name",me:"Me",add:"Add",email:"Email",password:"Password (min 10 characters)",pw_short:"Password must be at least 10 characters",login:"Log in",signup:"Sign up",logout:"Log out",signup_ok:"Account created. If email confirmation is required, confirm it then log in.",
 org_prompt:"Account / company name:",dup_phone:"This phone number belongs to another lead",new_lead:"+ New Lead",new_lead_h:"New Lead",
 name:"Name *",phone:"Phone",source:"Source",campaign:"Campaign / source details",stage:"Stage",priority:"Priority",value:"Estimated value (EGP)",next_step:"Next step",follow_up:"Follow-up date",notes:"Notes",
 save:"Save",del_lead:"Delete lead",del:"Delete",confirm_del:"Delete this item?",need_name:"Enter the lead name",saved:"Saved",added:"Added",
@@ -109,7 +112,7 @@ no_perm:"Only Owner and Manager can add members.",bad_file:"Invalid file",import
 let S={org:null,role:null,leads:[],reqs:[],mtgs:[],fus:[],view:"today",sel:null,q:"",fs:"",fsrc:"",mw:"up",fo:"",names:{},team:[],uid:null,tpl:[],qsrc:"WhatsApp",lang:(()=>{try{return localStorage.getItem("c2c_lang")||"ar"}catch(e){return"ar"}})()};
 const t=k=>{let v=T[S.lang][k];return v==null?k:v};
 const $=i=>document.getElementById(i),
-esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),
+esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])),
 num=v=>+String(v==null?"":v).replace(/[^\d.]/g,"")||0,fmt=v=>num(v)?num(v).toLocaleString("en-US"):"—",
 ymd=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"),
 today=()=>ymd(new Date()),
@@ -117,7 +120,7 @@ opts=(a,v,b)=>(b!=null?`<option value="">${b}</option>`:"")+a.map(x=>`<option ${
 cur=()=>S.leads.find(x=>x.id===S.sel),nm=id=>(S.leads.find(x=>x.id===id)||{}).name||"—";
 const waNum=p=>{let d=String(p||"").replace(/\D/g,"");if(!d)return"";if(d.startsWith("00"))d=d.slice(2);else if(d.startsWith("0"))d="20"+d.slice(1);return d};
 const telNum=p=>String(p||"").replace(/[^\d+]/g,"");
-const contact=(p,small)=>p?`<a class="btn ${small?"sm":""}" href="tel:${esc(telNum(p))}" onclick="event.stopPropagation()">📞 ${t("call")}</a><a class="btn wa ${small?"sm":""}" href="https://wa.me/${waNum(p)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">💬 ${t("wa")}</a>`:"";
+const contact=(p,small)=>p?`<a class="btn ${small?"sm":""}" href="tel:${esc(telNum(p))}" onclick="event.stopPropagation()">📞 ${t("call")}</a><a class="btn wa ${small?"sm":""}" href="https://wa.me/${waNum(p)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">💬 ${t("wa")}</a>`:"";
 function toast(m){let e=$("toast");e.textContent=m;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,2800)}
 async function run(p){let r=await p;if(r.error){let m=r.error.message||"";toast("⚠ "+(m.includes("leads_org_phone")?t("dup_phone"):m));throw r.error}return r.data}
 function applyLang(){
@@ -136,7 +139,9 @@ async function boot(){
   await ensureOrg();await load();await loadTeam();render();
 }
 async function login(sign){
-  let e=$("em").value.trim(),p=$("pw").value,r=sign?await sb.auth.signUp({email:e,password:p}):await sb.auth.signInWithPassword({email:e,password:p});
+  let e=$("em").value.trim(),p=$("pw").value;
+  if(sign&&p.length<10){$("aerr").textContent=t("pw_short");return}
+  let r=sign?await sb.auth.signUp({email:e,password:p}):await sb.auth.signInWithPassword({email:e,password:p});
   if(r.error){$("aerr").textContent=r.error.message;return}
   if(!r.data.session){$("aerr").textContent=t("signup_ok");return}
   boot();
@@ -157,7 +162,7 @@ function sendTpl(id){
   let l=S.leads.find(x=>x.id===id),sel=$("tpl_pick");if(!l||!sel||sel.value==="")return;
   let n=waNum(l.phone);if(!n){toast(t("no_phone"));return}
   let first=String(l.name||"").trim().split(/\s+/)[0],txt=S.tpl[+sel.value].x.replace(/\{name\}/g,first);
-  window.open("https://wa.me/"+n+"?text="+encodeURIComponent(txt),"_blank");
+  window.open("https://wa.me/"+n+"?text="+encodeURIComponent(txt),"_blank","noopener,noreferrer");
 }
 async function quickSave(){
   let n=$("q_name").value.trim(),p=$("q_phone").value.trim();
@@ -171,14 +176,16 @@ const oname=id=>id?(S.names[id]||(id===S.uid?t("me"):"—")):"—";
 const ownerTd=l=>S.role!=="agent"?`<td>${esc(oname(l.owner_id))}</td>`:"";
 const ownerOpts=v=>Object.entries(S.names).map(([id,n])=>`<option value="${id}" ${id===v?"selected":""}>${esc(n)}</option>`).join("");
 async function loadTeam(){
-  try{let r=await sb.rpc("team_names",{p_org:S.org});S.names={};(r.data||[]).forEach(x=>S.names[x.user_id]=x.name)}catch(e){}
-  if(["owner","manager","team_lead"].includes(S.role)){try{let r=await sb.rpc("list_team",{p_org:S.org});S.team=r.data||[]}catch(e){}}
+  try{let r=await sb.rpc("team_names",{p_org:S.org});S.names={};(r.data||[]).filter(x=>okId(x.user_id)).forEach(x=>S.names[x.user_id]=x.name)}catch(e){}
+  if(["owner","manager","team_lead"].includes(S.role)){try{let r=await sb.rpc("list_team",{p_org:S.org});S.team=(r.data||[]).filter(x=>okId(x.user_id))}catch(e){}}
 }
 async function setName(uid){let v=$("nm_"+uid).value.trim();await run(sb.rpc("set_member_name",{p_org:S.org,p_user:uid,p_name:v}));await loadTeam();render();toast(t("saved"))}
+/* IDs are placed inside inline onclick="..." strings, so only accept plain ID characters (uuid / number); real DB ids always match */
+const okId=v=>v==null||/^[\w-]{1,64}$/.test(String(v));
 async function load(){
   let R=await Promise.all([sb.from("leads").select("*").order("created_at",{ascending:false}),sb.from("requests").select("*").order("created_at",{ascending:false}),sb.from("meetings").select("*").order("meeting_date",{ascending:true}),sb.from("followups").select("*").order("followup_date",{ascending:false})]);
   for(const r of R)if(r.error){toast("⚠ "+r.error.message);return}
-  [S.leads,S.reqs,S.mtgs,S.fus]=R.map(r=>r.data);
+  [S.leads,S.reqs,S.mtgs,S.fus]=R.map(r=>(r.data||[]).filter(x=>okId(x.id)&&okId(x.lead_id)&&okId(x.owner_id)));
 }
 
 /* ---------- generic writes ---------- */
@@ -228,7 +235,7 @@ function rl(){$("list").innerHTML=rows(flt())}
 function dueLeads(){let d=today();return S.leads.filter(l=>l.follow_up&&l.follow_up<=d&&!DEAD.includes(l.stage)).sort((a,b)=>a.follow_up.localeCompare(b.follow_up))}
 function vToday(){
   let d=today(),D=dueLeads(),M=S.mtgs.filter(m=>m.meeting_date===d).sort((a,b)=>(a.meeting_time||"").localeCompare(b.meeting_time||""));
-  let dl=D.map(l=>`<div class="it"><div style="display:flex;justify-content:space-between;gap:8px;cursor:pointer" onclick="open_('${l.id}')"><span><b>${esc(l.name)}</b> <span class="chip">${esc(l.stage)}</span>${l.follow_up<d?`<span class="chip due">${t("overdue")} · ${l.follow_up}</span>`:""}<br><small>${esc(l.next_step||"")}</small></span><small class="ph">${esc(l.phone||"")}</small></div>
+  let dl=D.map(l=>`<div class="it"><div style="display:flex;justify-content:space-between;gap:8px;cursor:pointer" onclick="open_('${l.id}')"><span><b>${esc(l.name)}</b> <span class="chip">${esc(l.stage)}</span>${l.follow_up<d?`<span class="chip due">${t("overdue")} · ${esc(l.follow_up)}</span>`:""}<br><small>${esc(l.next_step||"")}</small></span><small class="ph">${esc(l.phone||"")}</small></div>
   <div class="acts">${contact(l.phone,true)}<button class="sm" onclick="snooze('${l.id}',1)">${t("d1")}</button><button class="sm" onclick="snooze('${l.id}',3)">${t("d3")}</button><button class="sm" onclick="snooze('${l.id}',7)">${t("d7")}</button><button class="sm" onclick="open_('${l.id}')">${t("add_fu")}</button></div></div>`).join("");
   let ml=M.map(m=>`<div class="it"><div style="display:flex;justify-content:space-between;gap:8px;cursor:pointer" onclick="open_('${m.lead_id}')"><span><b>${esc((m.meeting_time||"").slice(0,5))}</b> · <b>${esc(nm(m.lead_id))}</b><br><small>${esc(m.type||"")} ${esc(m.project||"")}</small></span></div>
   <div class="acts">${contact((S.leads.find(x=>x.id===m.lead_id)||{}).phone,true)}<select style="width:auto" onchange="upd('meetings','mtgs','${m.id}',{status:this.value})">${opts(MST,m.status)}</select></div></div>`).join("");
@@ -261,11 +268,11 @@ function vLead(){
   <div><label>${t("stage_after")}</label><select id="fu_st">${opts(ST,"",t("no_change"))}</select></div><div><label>${t("link_req")}</label><select id="fu_rq"><option value="">—</option>${rq.map(r=>`<option value="${r.id}">${esc(r.unit_type||r.type)} · ${esc(r.area||"")}</option>`).join("")}</select></div>
   <div><label>${t("next_step")}</label><input id="fu_nx"></div><div><label>${t("next_fu")}</label><input id="fu_nd" type="date"></div></div>
   <label>${t("what")}</label><textarea id="fu_note"></textarea><div class="row"><button class="p" onclick="addFu()">${t("add_fu")}</button></div>
-  ${fu.map(f=>`<div class="it"><b>${esc(f.channel)}</b> · <small>${f.followup_date}</small> ${f.stage_after?`<span class="chip">${esc(f.stage_after)}</span>`:""}<br>${esc(f.note)}${f.next_step||f.next_date?`<br><small>⏭ ${esc(f.next_step||"")} ${esc(f.next_date||"")}</small>`:""}<br><button class="d sm" onclick="del('followups','fus','${f.id}')">${t("del")}</button></div>`).join("")}</div>
+  ${fu.map(f=>`<div class="it"><b>${esc(f.channel)}</b> · <small>${esc(f.followup_date)}</small> ${f.stage_after?`<span class="chip">${esc(f.stage_after)}</span>`:""}<br>${esc(f.note)}${f.next_step||f.next_date?`<br><small>⏭ ${esc(f.next_step||"")} ${esc(f.next_date||"")}</small>`:""}<br><button class="d sm" onclick="del('followups','fus','${f.id}')">${t("del")}</button></div>`).join("")}</div>
   <div class="grid"><div class="card"><h3>Requests</h3><label>${t("type")}</label><select id="r_type">${opts(RT)}</select><label>${t("unit_type")}</label><input id="r_unit_type"><label>${t("area")}</label><input id="r_area"><label>${t("budget")}</label><input id="r_budget" inputmode="numeric"><label>${t("down")}</label><input id="r_down_payment"><label>${t("timing")}</label><input id="r_timing"><label>${t("notes")}</label><input id="r_note"><div class="row"><button class="p" onclick="addReq()">${t("add_req")}</button></div>
   ${rq.map(r=>`<div class="it"><b>${esc(r.type||"")}</b> ${esc(r.unit_type||"")} · ${esc(r.area||"")}<br><small>${t("budget")} ${fmt(r.budget)} ${esc(r.down_payment||"")} ${esc(r.timing||"")}</small><div class="row"><select onchange="upd('requests','reqs','${r.id}',{status:this.value})">${opts(RST,r.status)}</select><button class="d" onclick="del('requests','reqs','${r.id}')">${t("del")}</button></div></div>`).join("")}</div>
   <div class="card"><h3>Meetings</h3><label>${t("mdate")}</label><input id="m_meeting_date" type="date" value="${today()}"><label>${t("mtime")}</label><input id="m_meeting_time" type="time"><label>${t("type")}</label><select id="m_type">${opts(MT)}</select><label>${t("project")}</label><input id="m_project"><label>${t("notes")}</label><input id="m_note"><div class="row"><button class="p" onclick="addMtg()">${t("add_mtg")}</button></div>
-  ${mt.map(m=>`<div class="it"><b>${m.meeting_date}</b> ${esc((m.meeting_time||"").slice(0,5))} · ${esc(m.type||"")}<br><small>${esc(m.project||"")} ${esc(m.note||"")}</small><div class="row"><select onchange="upd('meetings','mtgs','${m.id}',{status:this.value})">${opts(MST,m.status)}</select><button class="d" onclick="del('meetings','mtgs','${m.id}')">${t("del")}</button></div></div>`).join("")}</div></div>
+  ${mt.map(m=>`<div class="it"><b>${esc(m.meeting_date)}</b> ${esc((m.meeting_time||"").slice(0,5))} · ${esc(m.type||"")}<br><small>${esc(m.project||"")} ${esc(m.note||"")}</small><div class="row"><select onchange="upd('meetings','mtgs','${m.id}',{status:this.value})">${opts(MST,m.status)}</select><button class="d" onclick="del('meetings','mtgs','${m.id}')">${t("del")}</button></div></div>`).join("")}</div></div>
   <div class="card"><h3>${t("timeline")}</h3>${ev.map(e=>`<div class="it"><b>${esc(e[0])}</b> · ${esc(e[1])}<br><small>${esc(e[2])}</small></div>`).join("")||`<small>${t("no_events")}</small>`}</div>
   ${old.length?`<div class="card"><h3>${t("old_data")}</h3>${old.map(([k,v])=>`<div class="it"><small>${esc(k)}</small><br>${esc(typeof v==="object"?JSON.stringify(v):v)}</div>`).join("")}</div>`:""}`;
 }
@@ -289,7 +296,7 @@ function vReqs(){
 function vMtgs(){
   let d=today(),L=S.mtgs.filter(m=>S.mw==="all"||(S.mw==="up"&&m.meeting_date>=d)||(S.mw==="past"&&m.meeting_date<d));
   return `<div class="row"><select onchange="S.mw=this.value;render()"><option value="up" ${S.mw==="up"?"selected":""}>${t("upcoming")}</option><option value="past" ${S.mw==="past"?"selected":""}>${t("past")}</option><option value="all" ${S.mw==="all"?"selected":""}>${t("all")}</option></select></div>
-  <div class="card" style="overflow:auto">${MST.map(s=>`<span class="chip">${s} · ${S.mtgs.filter(m=>m.status===s).length}</span>`).join("")}<table><tr><th>${t("when")}</th><th>${t("client")}</th><th>${t("type")}</th><th>${t("project")}</th><th>Status</th></tr>${L.map(m=>`<tr><td><b>${m.meeting_date}</b><br><small>${esc((m.meeting_time||"").slice(0,5))}</small></td><td class="go" onclick="open_('${m.lead_id}')"><b>${esc(nm(m.lead_id))}</b></td><td>${esc(m.type||"")}</td><td>${esc(m.project||"—")}</td><td><select onchange="upd('meetings','mtgs','${m.id}',{status:this.value})">${opts(MST,m.status)}</select></td></tr>`).join("")}</table></div>`;
+  <div class="card" style="overflow:auto">${MST.map(s=>`<span class="chip">${s} · ${S.mtgs.filter(m=>m.status===s).length}</span>`).join("")}<table><tr><th>${t("when")}</th><th>${t("client")}</th><th>${t("type")}</th><th>${t("project")}</th><th>Status</th></tr>${L.map(m=>`<tr><td><b>${esc(m.meeting_date)}</b><br><small>${esc((m.meeting_time||"").slice(0,5))}</small></td><td class="go" onclick="open_('${m.lead_id}')"><b>${esc(nm(m.lead_id))}</b></td><td>${esc(m.type||"")}</td><td>${esc(m.project||"—")}</td><td><select onchange="upd('meetings','mtgs','${m.id}',{status:this.value})">${opts(MST,m.status)}</select></td></tr>`).join("")}</table></div>`;
 }
 function vMaster(){
   let C=S.leads,A=C.filter(c=>!DEAD.includes(c.stage)),W=C.filter(c=>c.stage==="Closed Won"),sum=a=>a.reduce((x,c)=>x+num(c.value),0),d=today(),
@@ -313,7 +320,7 @@ async function addMember(){
   await run(sb.rpc("add_member",{p_org:S.org,p_email:e,p_role:$("mem_r").value}));$("mem_e").value="";toast(t("member_added"));
 }
 function exportCsv(){
-  let q=v=>'"'+String(v==null?"":v).replace(/"/g,'""')+'"',L=[["Name","Phone","Source","Campaign","Stage","Priority","Value","Next Step","Follow-up","Requests","Meetings","Follow-ups"].join(",")];
+  let q=v=>{let s=String(v==null?"":v);if(/^[=+\-@\t\r]/.test(s)&&!/^\+?[\d\s()-]+$/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'},L=[["Name","Phone","Source","Campaign","Stage","Priority","Value","Next Step","Follow-up","Requests","Meetings","Follow-ups"].join(",")];
   S.leads.forEach(l=>L.push([l.name,l.phone,l.source,l.campaign,l.stage,l.priority,l.value,l.next_step,l.follow_up,S.reqs.filter(r=>r.lead_id===l.id).length,S.mtgs.filter(m=>m.lead_id===l.id).length,S.fus.filter(f=>f.lead_id===l.id).length].map(q).join(",")));
   let a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+L.join("\n")],{type:"text/csv"}));a.download="CALL_TO_CLOSE_Leads_"+today()+".csv";a.click();
 }
